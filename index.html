@@ -1,30 +1,89 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#151312" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151312">
     <meta
       name="description"
-      content="Bharat Thakare — MCA student, aspiring software engineer, and curious builder."
-    />
-    <title>Bharat Thakare — Software Developer in the Making</title>
-    <link rel="icon" type="image/png" href="./images/icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      content="Bharat Thakare is an MCA student at ICEM, Pune, with a B.Sc. in Computer Science. Explore his web projects, Java practice, and the Kisan AI concept.">
+    <title>Bharat Thakare | Software Development Portfolio</title>
+    <link rel="canonical" href="https://bharatthakare.github.io/portfolio/">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content="https://bharatthakare.github.io/portfolio/">
+    <meta property="og:title" content="Bharat Thakare | Software Development Portfolio">
+    <meta
+      property="og:description"
+      content="Bharat Thakare is an MCA student at ICEM, Pune, with a B.Sc. in Computer Science. Explore his web projects, Java practice, and the Kisan AI concept.">
+    <meta property="og:image" content="https://bharatthakare.github.io/portfolio/images/bharat-thakare-social.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="Portrait of Bharat Thakare against a purple background">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@bharatthakare_">
+    <meta name="twitter:title" content="Bharat Thakare | Software Development Portfolio">
+    <meta
+      name="twitter:description"
+      content="Bharat Thakare is an MCA student at ICEM, Pune, with a B.Sc. in Computer Science. Explore his web projects, Java practice, and the Kisan AI concept.">
+    <meta name="twitter:image" content="https://bharatthakare.github.io/portfolio/images/bharat-thakare-social.jpg">
+    <meta name="twitter:image:alt" content="Portrait of Bharat Thakare against a purple background">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "@id": "https://bharatthakare.github.io/portfolio/#profile-page",
+        "url": "https://bharatthakare.github.io/portfolio/",
+        "name": "Bharat Thakare | Software Development Portfolio",
+        "inLanguage": "en",
+        "primaryImageOfPage": {
+          "@id": "https://bharatthakare.github.io/portfolio/#portrait"
+        },
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://bharatthakare.github.io/portfolio/#bharat-thakare",
+          "name": "Bharat Thakare",
+          "url": "https://bharatthakare.github.io/portfolio/",
+          "description": "MCA student at Indira College of Engineering & Management in Pune with a B.Sc. in Computer Science and interests in full-stack web development, Java, and artificial intelligence.",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://bharatthakare.github.io/portfolio/#portrait",
+            "contentUrl": "https://bharatthakare.github.io/portfolio/images/bharat-thakare-portrait.jpg",
+            "width": 960,
+            "height": 1202,
+            "caption": "Portrait of Bharat Thakare against a purple background"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "R. A. College, Washim"
+          },
+          "sameAs": [
+            "https://github.com/bharatthakare",
+            "https://www.linkedin.com/in/bharatthakare",
+            "https://x.com/bharatthakare_",
+            "https://www.instagram.com/bharatthakaree/"
+          ]
+        }
+      }
+    </script>
+    <link rel="icon" type="image/png" sizes="96x96" href="images/bharat-thakare-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400..800&amp;display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <div class="page-grain" aria-hidden="true"></div>
 
     <header class="site-header">
       <nav class="navbar" aria-label="Main navigation">
-        <a class="brand" href="#home" aria-label="Bharat home"
+        <a class="brand" href="#home" aria-label="B T. Bharat Thakare, home"
           >B T<span>.</span></a
         >
         <button
@@ -35,7 +94,7 @@
           aria-expanded="false"
           aria-controls="navLinks"
         >
-          <span></span><span></span>
+          <span aria-hidden="true"></span><span aria-hidden="true"></span>
         </button>
         <div class="nav-links" id="navLinks">
           <a href="#projects">Projects</a>
@@ -56,78 +115,90 @@
       </nav>
     </header>
 
-    <main>
-      <section class="hero section" id="home">
-        <aside class="profile-card" aria-label="About Bharat">
+    <main id="main-content" tabindex="-1">
+      <section class="hero section" id="home" aria-labelledby="hero-title">
+        <div class="profile-card">
           <div class="portrait-wrap">
             <img
-              src="images/BT.jpg"
-              alt="Bharat Thakare"
+              src="images/bharat-thakare-portrait.jpg"
+              srcset="
+                images/bharat-thakare-portrait-320.jpg 320w,
+                images/bharat-thakare-portrait-600.jpg 600w,
+                images/bharat-thakare-portrait.jpg 960w
+              "
+              sizes="(min-width: 900px) 220px, (min-width: 681px) 135px, (min-width: 601px) 276px, (min-width: 358px) 294px, calc(100vw - 64px)"
+              width="960"
+              height="1202"
+              fetchpriority="high"
+              alt="Portrait of Bharat Thakare against a purple background"
               class="profile-photo">
           </div>
-          <h2 style="font-size: 39px;">Bharat Thakare</h2>
-          <span class="profile-mark">✦</span>
-          <p>
+          <p class="profile-name">Bharat Thakare</p>
+          <span class="profile-mark" aria-hidden="true">✦</span>
+          <p class="profile-intro">
             A curious MCA student learning to turn small ideas into useful
             things.
           </p>
-          <div class="social-dots" aria-label="Areas of interest">
+          <div class="social-dots" aria-hidden="true">
             <span title="Development">⌘</span><span title="Learning">↗</span
             ><span title="Creative work">✳</span
             ><span title="Problem solving">◈</span>
           </div>
           <div class="profile-foot">
-            <span class="status-dot"></span> Maharashtra, India
+            <span class="status-dot" aria-hidden="true"></span> Maharashtra, India
           </div>
-        </aside>
+        </div>
 
         <div class="hero-main">
           <p class="eyebrow">
-            <span class="status-dot"></span> MCA STUDENT · ASPIRING DEVELOPER
+            <span class="status-dot" aria-hidden="true"></span> MCA STUDENT · ASPIRING DEVELOPER
           </p>
-          <h1>SOFTWARE<br /><span>DEVELOPER</span></h1>
+          <h1 id="hero-title">
+            <span class="visually-hidden">Bharat Thakare, </span>SOFTWARE<br><span>DEVELOPER</span>
+          </h1>
           <p class="hero-copy">
-            I’m Bharat — learning the craft of building thoughtful digital
-            experiences, one line of code and one project at a time.
+            I’m Bharat Thakare, an MCA student in Pune, Maharashtra. I’m
+            developing my skills in full-stack web development and learning
+            Java and data structures through hands-on practice.
           </p>
           <div class="stats">
             <div>
-              <strong>+03</strong><span>YEARS OF<br />COMPUTER SCIENCE</span>
+              <strong>+03</strong><span>YEARS OF<br>COMPUTER SCIENCE</span>
             </div>
             <div>
-              <strong>+06</strong><span>CORE SKILLS<br />IN PROGRESS</span>
+              <strong>+06</strong><span>CORE SKILLS<br>IN PROGRESS</span>
             </div>
             <div>
-              <strong>∞</strong><span>THINGS LEFT<br />TO LEARN</span>
+              <strong>∞</strong><span>THINGS LEFT<br>TO LEARN</span>
             </div>
           </div>
           <div class="feature-cards">
-            <a class="feature-card feature-orange" href="#projects">
-              <span class="feature-icon">⌘</span>
-              <span class="feature-title">CODE, LEARN,<br />REPEAT.</span>
-              <span class="feature-arrow">↗</span>
+            <a class="feature-card feature-orange" href="#projects" aria-label="Code, learn, repeat. View projects">
+              <span class="feature-icon" aria-hidden="true">⌘</span>
+              <span class="feature-title">CODE, LEARN,<br>REPEAT.</span>
+              <span class="feature-arrow" aria-hidden="true">↗</span>
               <span class="scribble scribble-orange" aria-hidden="true"></span>
             </a>
             <a class="feature-card feature-lime" href="#toolkit">
-              <span class="feature-icon">▣</span>
+              <span class="feature-icon" aria-hidden="true">▣</span>
               <span class="feature-title"
-                >JAVA, PYTHON,<br />WEB & DATABASES.</span
+                >JAVA, PYTHON,<br>WEB & DATABASES.</span
               >
-              <span class="feature-arrow">↗</span>
+              <span class="feature-arrow" aria-hidden="true">↗</span>
               <span class="scribble scribble-lime" aria-hidden="true"></span>
             </a>
           </div>
         </div>
       </section>
 
-      <section class="section content-section" id="projects">
+      <section class="section content-section" id="projects" aria-labelledby="projects-title" tabindex="-1">
         <div class="section-title">
           <p class="eyebrow">A FEW THINGS I'M BUILDING</p>
-          <h2>RECENT<br /><span>PROJECTS</span></h2>
+          <h2 id="projects-title">RECENT<br><span>PROJECTS</span></h2>
         </div>
         <div class="project-list">
           <a class="project-row" href="https://bharatthakare.github.io/agroR/">
-            <div class="project-thumb thumb-purple">
+            <div class="project-thumb thumb-purple" aria-hidden="true">
               <span>AI</span><i>✳</i>
             </div>
             <div class="project-info">
@@ -135,14 +206,15 @@
                 agroR | Kisan AI <span class="project-type">Concept / innovation</span>
               </h3>
               <p>
-                Exploring how AI could make useful information more accessible
-                for farmers.
+                The AgroR website introduces Kisan AI, a concept for making
+                crop insights and other practical farming information easier
+                for farmers to access.
               </p>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="project-row" href="#home">
-            <div class="project-thumb thumb-green">
+            <div class="project-thumb thumb-green" aria-hidden="true">
               <span>&lt;/&gt;</span><i>01</i>
             </div>
             <div class="project-info">
@@ -151,25 +223,26 @@
                 <span class="project-type">HTML · CSS · JS</span>
               </h3>
               <p>
-                A personal corner of the internet for my learning journey and
-                work.
+                A responsive portfolio built with HTML, CSS, and JavaScript
+                and published on GitHub Pages to document my education,
+                projects, and technical skills.
               </p>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="project-row" href="#contact">
-            <div class="project-thumb thumb-red"><span>DSA</span><i>02</i></div>
+            <div class="project-thumb thumb-red" aria-hidden="true"><span>DSA</span><i>02</i></div>
             <div class="project-info">
               <h3>
                 Programming Practice
                 <span class="project-type">Python · Java</span>
               </h3>
               <p>
-                Small exercises to sharpen logic, fundamentals, and
-                problem-solving.
+                Exercises in Python and Java to practice data structures,
+                algorithms, and breaking problems into smaller steps.
               </p>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </a>
         </div>
         <p class="section-footnote">
@@ -177,10 +250,10 @@
         </p>
       </section>
 
-      <section class="section content-section" id="journey">
+      <section class="section content-section" id="journey" aria-labelledby="journey-title" tabindex="-1">
         <div class="section-title">
           <p class="eyebrow">THE ROAD SO FAR</p>
-          <h2>MY LEARNING<br /><span>JOURNEY</span></h2>
+          <h2 id="journey-title">MY LEARNING<br><span>JOURNEY</span></h2>
         </div>
         <div class="timeline">
           <article class="timeline-item">
@@ -190,7 +263,7 @@
               <p>Built the foundation for the next chapter in my education.</p>
               <span class="timeline-meta">Completed</span>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </article>
           <article class="timeline-item">
             <span class="timeline-date">02 / UNDERGRADUATE</span>
@@ -202,88 +275,101 @@
               </p>
               <span class="timeline-meta">Completed</span>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </article>
           <article class="timeline-item">
             <span class="timeline-date">03 / POSTGRADUATE</span>
             <div>
               <h3>Master of Computer Applications</h3>
               <p>
-                ICEM, Pune - Growing my foundation in programming, databases, software
-                development, and problem-solving.
+                Indira College of Engineering &amp; Management (ICEM), Pune.
+                I’m building on my undergraduate studies through programming,
+                databases, and software development.
               </p>
               <span class="timeline-meta current">Currently Pursuing</span>
             </div>
-            <span class="row-arrow" >↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </article>
         </div>
         <div class="journey-note">
-          <span class="note-mark">✳</span>
-          <p>
-            <strong>Still in progress.</strong><br />I’m not claiming to know it
-            all. I’m here to keep learning, make things, and get a little better
-            every week.
-          </p>
+          <span class="note-mark" aria-hidden="true">✳</span>
+          <div>
+            <h3>About Bharat Thakare</h3>
+            <p>
+              I completed a B.Sc. in Computer Science at R. A. College in
+              Washim before moving on to a Master of Computer Applications in
+              Pune. I’m interested in how a web application fits together
+              from the interface to the database. I’m exploring the MERN
+              stack (MongoDB, Express, React, and Node.js) alongside Java
+              and data structures.
+            </p>
+            <p>
+              I published this portfolio and the AgroR project site to share
+              what I’m building. With AgroR, I’m exploring how AI could
+              present crop information around the decisions farmers make
+              every day.
+            </p>
+          </div>
         </div>
       </section>
 
-      <section class="section content-section" id="toolkit">
+      <section class="section content-section" id="toolkit" aria-labelledby="toolkit-title" tabindex="-1">
         <div class="section-title">
           <p class="eyebrow">TOOLS IN MY WORKFLOW</p>
-          <h2>MY<br /><span>TOOLKIT</span></h2>
+          <h2 id="toolkit-title">MY<br><span>TOOLKIT</span></h2>
         </div>
         <div class="tool-grid">
           <div class="tool-item">
-            <span class="tool-logo logo-html">&lt;/&gt;</span>
+            <span class="tool-logo logo-html" aria-hidden="true">&lt;/&gt;</span>
             <div>
               <h3>HTML & CSS</h3>
               <p>Structure and styling</p>
             </div>
           </div>
           <div class="tool-item">
-            <span class="tool-logo logo-js">JS</span>
+            <span class="tool-logo logo-js" aria-hidden="true">JS</span>
             <div>
               <h3>JavaScript</h3>
               <p>Web interactions</p>
             </div>
           </div>
           <div class="tool-item">
-            <span class="tool-logo logo-python">Py</span>
+            <span class="tool-logo logo-python" aria-hidden="true">Py</span>
             <div>
               <h3>Python</h3>
               <p>Logic and practice</p>
             </div>
           </div>
           <div class="tool-item">
-            <span class="tool-logo logo-java">J</span>
+            <span class="tool-logo logo-java" aria-hidden="true">J</span>
             <div>
               <h3>Java</h3>
               <p>Programming basics</p>
             </div>
           </div>
           <div class="tool-item">
-            <span class="tool-logo logo-db">▤</span>
+            <span class="tool-logo logo-db" aria-hidden="true">▤</span>
             <div>
               <h3>DBMS / SQL</h3>
               <p>Data fundamentals</p>
             </div>
           </div>
           <div class="tool-item">
-            <span class="tool-logo logo-git">⌘</span>
+            <span class="tool-logo logo-git" aria-hidden="true">⌘</span>
             <div>
               <h3>Git & GitHub</h3>
               <p>Version control</p>
             </div>
           </div>
           <div class="tool-item">
-            <span class="tool-logo logo-vscode">⌁</span>
+            <span class="tool-logo logo-vscode" aria-hidden="true">⌁</span>
             <div>
               <h3>VS Code</h3>
               <p>Everyday editor</p>
             </div>
           </div>
           <div class="tool-item">
-            <span class="tool-logo logo-ai">✳</span>
+            <span class="tool-logo logo-ai" aria-hidden="true">✳</span>
             <div>
               <h3>AI tools</h3>
               <p>Research and ideation</p>
@@ -293,55 +379,55 @@
       </section>
 
       
-      <section class="section content-section" id="connect">
+      <section class="section content-section" id="connect" aria-labelledby="connect-title" tabindex="-1">
         <div class="section-title">
           <p class="eyebrow">FIND ME ON THE INTERNET</p>
-          <h2>LET'S<br /><span>CONNECT</span></h2>
+          <h2 id="connect-title">LET'S<br><span>CONNECT</span></h2>
         </div>
 
         <div class="thought-list">
           <a class="thought-row social-row"
             href="https://www.linkedin.com/in/bharatthakare"
-            target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="me noopener noreferrer">
             <div>
               <h3>LinkedIn</h3>
               <p>Connect with me professionally and explore my journey.</p>
               <span class="thought-meta">01 — PROFESSIONAL NETWORK</span>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </a>
 
           <a class="thought-row social-row"
             href="https://github.com/bharatthakare"
-            target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="me noopener noreferrer">
             <div>
               <h3>GitHub</h3>
               <p>Explore my code, projects, and things I'm learning.</p>
               <span class="thought-meta">02 — CODE & PROJECTS</span>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </a>
 
           <a class="thought-row social-row"
             href="https://x.com/bharatthakare_"
-            target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="me noopener noreferrer">
             <div>
               <h3>X / Twitter</h3>
               <p>Follow my thoughts, updates, and technology interests.</p>
               <span class="thought-meta">03 — THOUGHTS & UPDATES</span>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </a>
 
           <a class="thought-row social-row"
             href="https://www.instagram.com/bharatthakaree/"
-            target="_blank" rel="noopener noreferrer">
+            target="_blank" rel="me noopener noreferrer">
             <div>
               <h3>Instagram</h3>
               <p>A little glimpse of my life beyond coding.</p>
               <span class="thought-meta">04 — LIFE & MOMENTS</span>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </a>
 
           <a class="thought-row social-row"
@@ -351,37 +437,37 @@
               <p>Have an idea, opportunity, or project? Let's talk.</p>
               <span class="thought-meta">05 — GET IN TOUCH</span>
             </div>
-            <span class="row-arrow">↗</span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
           </a>
         </div>
       </section>
 
 
-      <section class="section contact-section" id="contact">
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title" tabindex="-1">
         <div class="section-title">
           <p class="eyebrow">HAVE SOMETHING IN MIND?</p>
-          <h2>LET'S WORK<br /><span>TOGETHER</span></h2>
+          <h2 id="contact-title">LET'S WORK<br><span>TOGETHER</span></h2>
           <p class="contact-intro">
-            A project idea, a learning opportunity, or just a good conversation
-            — my inbox is open.
+            Get in touch about a project, an internship opportunity, or a
+            conversation about what you’re building.
           </p>
         </div>
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form" id="contactForm" aria-describedby="contact-form-note">
           <div class="form-pair">
             <label
               >Name<input
                 type="text"
                 name="name"
+                autocomplete="name"
                 placeholder="Bharat Thakare"
-                required
-            /></label>
+                required></label>
             <label
               >Email<input
                 type="email"
                 name="email"
+                autocomplete="email"
                 placeholder="bharatthakare@zohomail.in"
-                required
-            /></label>
+                required></label>
           </div>
           <label
             >What is this about?
@@ -402,9 +488,9 @@
             ></textarea>
           </label>
           <button class="submit-button" type="submit">
-            Send a message <span>↗</span>
+            Send a message <span aria-hidden="true">↗</span>
           </button>
-          <p class="form-note">
+          <p class="form-note" id="contact-form-note">
             This opens your email app with the message ready to send.
           </p>
         </form>
@@ -412,8 +498,8 @@
     </main>
 
     <footer class="site-footer">
-      <a class="footer-brand" href="#home">B<span>.</span></a>
-      <p>Made with Love &#128156.</p>
+      <a class="footer-brand" href="#home" aria-label="B. Bharat Thakare, back to top">B<span>.</span></a>
+      <p>Made with Love &#128156;.</p>
       <span>© <span id="year"></span> Bharat Thakare</span>
     </footer>
   </body>

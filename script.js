@@ -30,14 +30,25 @@ menuToggle.addEventListener("click", () => {
   menuToggle.setAttribute("aria-expanded", String(open));
   menuToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
 });
-navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
-document.addEventListener("keydown", event => { if (event.key === "Escape") closeMenu(); });
+const navItems = navLinks.querySelectorAll("a");
+navItems.forEach(link => link.addEventListener("click", () => {
+  if (!navLinks.classList.contains("open")) return;
+
+  closeMenu();
+  const section = document.getElementById(link.hash.slice(1));
+  section?.focus({ preventScroll: true });
+}));
+document.addEventListener("keydown", event => {
+  if (event.key !== "Escape" || !navLinks.classList.contains("open")) return;
+
+  closeMenu();
+  menuToggle.focus();
+});
 document.addEventListener("click", event => {
   if (!navLinks.contains(event.target) && !menuToggle.contains(event.target)) closeMenu();
 });
 
 const sections = document.querySelectorAll("main section[id]");
-const navItems = navLinks.querySelectorAll("a");
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
