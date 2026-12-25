@@ -1,8 +1,8 @@
 # Bharat Thakare — Personal Portfolio
 
-A responsive personal portfolio showcasing my journey as an MCA student, my projects, technical skills, learning journey, and ways to connect with me.
+A responsive personal portfolio showcasing my journey as an MCA student, projects, technical skills, learning journey, and ways to connect.
 
-Built with HTML, CSS, and JavaScript, the portfolio features a modern dark theme, responsive layouts, and a clean, minimal design.
+Built with HTML, CSS, and JavaScript, the portfolio features a modern dark theme, responsive layouts, and a clean, minimal design. The live site is [bharatthakare.vercel.app](https://bharatthakare.vercel.app/).
 
 ## ✨ Features
 
@@ -13,7 +13,7 @@ Built with HTML, CSS, and JavaScript, the portfolio features a modern dark theme
 - **Technical Toolkit** — Showcases technologies and skills I'm exploring.
 - **Social Connections** — Links to LinkedIn, GitHub, X (Twitter), Instagram, and email.
 - **Interactive Navigation** — Mobile navigation and active-section highlighting.
-- **Theme Toggle** — Switches the appearance if enabled in the current implementation.
+- **Theme Toggle** — Switches between dark and light appearance.
 - **Contact Form** — Prepares an email draft in the visitor's default email application.
 
 ## 🛠️ Tech Stack
@@ -28,16 +28,20 @@ The website uses system font fallbacks when Google Fonts are unavailable.
 ## 📁 Project Structure
 
 ```text
-bharat-portfolio/
+portfolio/
 ├── index.html
 ├── style.css
 ├── script.js
 ├── README.md
+├── sitemap.xml
+├── robots.txt
 └── images/
-    └── Bharat.png
+    ├── bharat-thakare-portrait.jpg
+    ├── bharat-thakare-social.jpg
+    └── bharat-thakare-icon.png
 ```
 
-*The `images/` folder contains the favicon and any profile images used by the website. Adjust the filenames to match your actual project files.*
+The `images/` folder also contains responsive portrait sizes and other image assets used by the website.
 
 ## 🚀 Run Locally
 
@@ -62,22 +66,18 @@ Before publishing, make sure to:
 
 **Project note:** Kisan AI is presented as a concept or innovation unless a completed implementation is explicitly available. Project descriptions should reflect the actual development status.
 
-## 🌐 Deploy on GitHub Pages
+## 🌐 Deploy on Vercel
 
-1. Push the portfolio files to a GitHub repository.
-2. Open the repository on GitHub.
-3. Navigate to **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Choose your main branch and the `/ (root)` folder.
-6. Click **Save**.
-7. Wait for GitHub Pages to publish the site, then open the URL provided in the Pages settings.
+1. Import the GitHub repository into Vercel.
+2. Select the repository root as the project root and use the **Other** framework preset.
+3. Leave build and install commands empty; this is a static HTML, CSS, and JavaScript site.
+4. Deploy and assign `bharatthakare.vercel.app` to the project.
 
-Make sure `index.html` is in the repository root for this setup.
+The existing GitHub Pages workflow files remain in the repository; the canonical URL and SEO metadata point to the Vercel deployment. Keep `google2f4d591057030938.html` at the site root for the existing Google Search Console verification.
 
 ## 📌 Future Improvements
 
 - Add more completed projects with source-code and live-demo links.
-- Improve accessibility and keyboard navigation.
 - Add project filters or additional interactive elements.
 - Continue refining the responsive layout and visual design.
 

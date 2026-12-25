@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://bharatthakare.github.io/portfolio/</loc>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://bharatthakare.vercel.app/</loc>
+    <image:image>
+      <image:loc>https://bharatthakare.vercel.app/images/bharat-thakare-portrait.jpg</image:loc>
+      <image:title>Bharat Thakare</image:title>
+      <image:caption>Bharat Thakare, MCA student and aspiring developer</image:caption>
+    </image:image>
+  </url>
 </urlset>
